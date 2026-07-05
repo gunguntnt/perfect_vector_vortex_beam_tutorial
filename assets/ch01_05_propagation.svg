@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="360" viewBox="0 0 760 360">
+<rect class="bg" width="760" height="360"/><style>
+  .bg { fill: #ffffff; }
+  .axis { stroke: #444; stroke-width: 1.2; }
+  .line1 { fill: none; stroke: #2563eb; stroke-width: 2.4; }
+  .line2 { fill: none; stroke: #dc2626; stroke-width: 2.4; stroke-dasharray: 6 4; }
+  .soft { fill: #eff6ff; stroke: #93c5fd; stroke-width: 1.2; }
+  .soft2 { fill: #fff7ed; stroke: #fdba74; stroke-width: 1.2; }
+  .grid { stroke: #d4d4d8; stroke-width: 0.8; }
+  .arrow { stroke: #111827; stroke-width: 1.8; marker-end: url(#arrow); }
+  .txt { font-family: Arial, 'Microsoft YaHei', sans-serif; font-size: 15px; fill: #111827; }
+  .small { font-family: Arial, 'Microsoft YaHei', sans-serif; font-size: 12px; fill: #374151; }
+</style>
+<defs>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+    <path d="M0,0 L0,6 L9,3 z" fill="#111827" />
+  </marker>
+</defs>
+<text class="txt" x="32" y="34">Fresnel 与 Fraunhofer：同一传播过程在不同距离下的近似</text>
+<rect class="soft" x="70" y="95" width="95" height="170"/><text class="small" x="82" y="82">初始平面</text><text class="small" x="82" y="285">U(x,y,0)</text>
+<line class="arrow" x1="185" y1="180" x2="360" y2="180"/><text class="small" x="250" y="160">传播距离 z</text>
+<rect class="soft2" x="385" y="110" width="95" height="140"/><text class="small" x="392" y="95">中近场</text><text class="small" x="396" y="270">Fresnel</text>
+<line class="arrow" x1="500" y1="180" x2="625" y2="180"/>
+<rect class="soft" x="645" y="125" width="75" height="110"/><text class="small" x="642" y="110">远场</text><text class="small" x="638" y="255">Fraunhofer</text>
+<text class="small" x="90" y="325">传播后振幅和相位都会变化，不是简单平移</text>
+</svg>

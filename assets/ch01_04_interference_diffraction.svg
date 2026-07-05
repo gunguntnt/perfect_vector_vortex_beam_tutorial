@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="360" viewBox="0 0 760 360">
+<rect class="bg" width="760" height="360"/><style>
+  .bg { fill: #ffffff; }
+  .axis { stroke: #444; stroke-width: 1.2; }
+  .line1 { fill: none; stroke: #2563eb; stroke-width: 2.4; }
+  .line2 { fill: none; stroke: #dc2626; stroke-width: 2.4; stroke-dasharray: 6 4; }
+  .soft { fill: #eff6ff; stroke: #93c5fd; stroke-width: 1.2; }
+  .soft2 { fill: #fff7ed; stroke: #fdba74; stroke-width: 1.2; }
+  .grid { stroke: #d4d4d8; stroke-width: 0.8; }
+  .arrow { stroke: #111827; stroke-width: 1.8; marker-end: url(#arrow); }
+  .txt { font-family: Arial, 'Microsoft YaHei', sans-serif; font-size: 15px; fill: #111827; }
+  .small { font-family: Arial, 'Microsoft YaHei', sans-serif; font-size: 12px; fill: #374151; }
+</style>
+<defs>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+    <path d="M0,0 L0,6 L9,3 z" fill="#111827" />
+  </marker>
+</defs>
+<text class="txt" x="32" y="34">干涉与衍射：先叠加光场，再得到光强</text>
+<rect class="soft" x="55" y="75" width="230" height="90"/><text class="txt" x="82" y="112">相位相同</text><text class="small" x="82" y="140">波峰对波峰 → 增强</text>
+<rect class="soft2" x="55" y="200" width="230" height="90"/><text class="txt" x="82" y="237">相位相差 π</text><text class="small" x="82" y="265">波峰对波谷 → 抵消</text>
+<line class="arrow" x1="320" y1="120" x2="425" y2="120"/><line class="arrow" x1="320" y1="245" x2="425" y2="245"/>
+<rect x="455" y="78" width="18" height="214" fill="#111827"/><rect x="455" y="165" width="18" height="40" fill="#ffffff"/>
+<path class="line1" d="M480 185 C520 110,575 105,640 115 C670 120,690 135,710 150"/>
+<path class="line2" d="M480 185 C520 260,575 265,640 255 C670 250,690 235,710 220"/>
+<text class="small" x="510" y="315">孔径后光场扩展并重新叠加，形成衍射图样</text>
+</svg>

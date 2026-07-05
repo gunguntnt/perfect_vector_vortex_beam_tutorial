@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="360" viewBox="0 0 760 360">
+<rect class="bg" width="760" height="360"/><style>
+  .bg { fill: #ffffff; }
+  .axis { stroke: #444; stroke-width: 1.2; }
+  .line1 { fill: none; stroke: #2563eb; stroke-width: 2.4; }
+  .line2 { fill: none; stroke: #dc2626; stroke-width: 2.4; stroke-dasharray: 6 4; }
+  .soft { fill: #eff6ff; stroke: #93c5fd; stroke-width: 1.2; }
+  .soft2 { fill: #fff7ed; stroke: #fdba74; stroke-width: 1.2; }
+  .grid { stroke: #d4d4d8; stroke-width: 0.8; }
+  .arrow { stroke: #111827; stroke-width: 1.8; marker-end: url(#arrow); }
+  .txt { font-family: Arial, 'Microsoft YaHei', sans-serif; font-size: 15px; fill: #111827; }
+  .small { font-family: Arial, 'Microsoft YaHei', sans-serif; font-size: 12px; fill: #374151; }
+</style>
+<defs>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+    <path d="M0,0 L0,6 L9,3 z" fill="#111827" />
+  </marker>
+</defs>
+<text class="txt" x="32" y="34">复振幅：一个复数同时保存振幅和相位</text>
+<line class="axis" x1="120" y1="250" x2="360" y2="250"/><line class="axis" x1="180" y1="310" x2="180" y2="80"/>
+<line class="arrow" x1="180" y1="250" x2="310" y2="135"/>
+<path d="M225 250 A45 45 0 0 0 213 220" fill="none" stroke="#16a34a" stroke-width="2"/>
+<text class="small" x="315" y="130">U=Ae^{iφ}</text><text class="small" x="245" y="232">φ</text><text class="small" x="245" y="176">长度 A</text>
+<text class="small" x="330" y="268">实部</text><text class="small" x="190" y="96">虚部</text>
+<rect class="soft" x="455" y="95" width="210" height="60"/><rect class="soft2" x="455" y="205" width="210" height="60"/>
+<text class="txt" x="480" y="130">|U| → 振幅图</text><text class="txt" x="480" y="240">arg(U) → 相位图</text>
+<line class="arrow" x1="560" y1="155" x2="560" y2="195"/>
+</svg>

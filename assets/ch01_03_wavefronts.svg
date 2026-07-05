@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="360" viewBox="0 0 760 360">
+<rect class="bg" width="760" height="360"/><style>
+  .bg { fill: #ffffff; }
+  .axis { stroke: #444; stroke-width: 1.2; }
+  .line1 { fill: none; stroke: #2563eb; stroke-width: 2.4; }
+  .line2 { fill: none; stroke: #dc2626; stroke-width: 2.4; stroke-dasharray: 6 4; }
+  .soft { fill: #eff6ff; stroke: #93c5fd; stroke-width: 1.2; }
+  .soft2 { fill: #fff7ed; stroke: #fdba74; stroke-width: 1.2; }
+  .grid { stroke: #d4d4d8; stroke-width: 0.8; }
+  .arrow { stroke: #111827; stroke-width: 1.8; marker-end: url(#arrow); }
+  .txt { font-family: Arial, 'Microsoft YaHei', sans-serif; font-size: 15px; fill: #111827; }
+  .small { font-family: Arial, 'Microsoft YaHei', sans-serif; font-size: 12px; fill: #374151; }
+</style>
+<defs>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+    <path d="M0,0 L0,6 L9,3 z" fill="#111827" />
+  </marker>
+</defs>
+<text class="txt" x="32" y="34">平面波与球面波：波前是相位相同的点组成的面</text>
+<text class="txt" x="90" y="78">平面波</text>
+<line class="grid" x1="80" y1="105" x2="80" y2="290"/><line class="grid" x1="125" y1="105" x2="125" y2="290"/><line class="grid" x1="170" y1="105" x2="170" y2="290"/><line class="grid" x1="215" y1="105" x2="215" y2="290"/>
+<line class="arrow" x1="250" y1="160" x2="340" y2="160"/><line class="arrow" x1="250" y1="235" x2="340" y2="235"/>
+<text class="small" x="255" y="145">传播方向 z</text>
+<text class="txt" x="475" y="78">球面波</text>
+<circle cx="555" cy="205" r="12" fill="#dc2626"/><circle cx="555" cy="205" r="45" fill="none" stroke="#93c5fd" stroke-width="2"/><circle cx="555" cy="205" r="82" fill="none" stroke="#93c5fd" stroke-width="2"/><circle cx="555" cy="205" r="120" fill="none" stroke="#93c5fd" stroke-width="2"/>
+<line class="arrow" x1="555" y1="205" x2="660" y2="135"/><line class="arrow" x1="555" y1="205" x2="674" y2="230"/>
+<text class="small" x="530" y="325">点光源向外发散，r 越大振幅越小</text>
+</svg>

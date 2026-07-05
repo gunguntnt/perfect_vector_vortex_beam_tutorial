@@ -1,0 +1,9 @@
+.obsidian/workspace*
+.obsidian/cache/
+.trash/
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+~$*
+.DS_Store
